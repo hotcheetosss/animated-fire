@@ -1,0 +1,6 @@
+﻿  main.cpp
+C:\Users\mukhamedzhan\Desktop\cfg\1assign\1assign\main.cpp(348,53): warning C4566: символ, представленный универсальным именем символа "\U0001F525", невозможно представить в текущей кодовой странице (1251)
+C:\Users\mukhamedzhan\Desktop\cfg\1assign\1assign\main.cpp(411,34): warning C4305: аргумент: усечение из "double" в "GLfloat"
+C:\Users\mukhamedzhan\Desktop\cfg\1assign\1assign\main.cpp(411,28): warning C4305: аргумент: усечение из "double" в "GLfloat"
+C:\Users\mukhamedzhan\Desktop\cfg\1assign\1assign\main.cpp(411,22): warning C4305: аргумент: усечение из "double" в "GLfloat"
+  1assign.vcxproj -> C:\Users\mukhamedzhan\Desktop\cfg\1assign\x64\Debug\1assign.exe
